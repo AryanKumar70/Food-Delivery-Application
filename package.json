@@ -1,0 +1,9 @@
+{
+  "name": "quickbite-food-delivery",
+  "version": "1.0.0",
+  "description": "QuickBite - Online Food Delivery mini-project (React + Node, localStorage as database)",
+  "main": "server/server.js",
+  "scripts": { "start": "node server/server.js" },
+  "engines": { "node": ">=16" },
+  "license": "MIT"
+}
